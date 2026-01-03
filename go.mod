@@ -11,8 +11,7 @@ require (
 	github.com/vcaesar/gops v0.20.0
 	github.com/vcaesar/imgo v0.12.1
 	github.com/vcaesar/tt v0.11.0
-	golang.org/x/image v0.0.0-20210607152325-775e3b0c77b9
-	golang.org/x/net v0.0.0-20201110031124-69a78807bb2b // indirect
+	golang.org/x/image v0.18.0
 )
 
 // replace golang.org/x/sys => github.com/golang/sys v0.0.0-20190109145017-48ac38b7c8cb
